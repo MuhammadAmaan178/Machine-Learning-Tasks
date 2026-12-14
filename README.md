@@ -27,6 +27,18 @@ Machine-Learning-Tasks/
 ├── Lab_06/
 │   └── Lab-06.ipynb      # Support Vector Machines (SVM) & Hyperparameter Tuning (Titanic Dataset)
 │
+├── Lab_08/
+│   └── Lab_08.ipynb      # K-Nearest Neighbors (KNN) Classification (Iris Dataset)
+│
+├── Lab_09/
+│   └── Lab_09.ipynb      # Gaussian Naive Bayes Classification (Iris Dataset)
+│
+├── Lab_10/
+│   └── Lab_10.ipynb      # K-Means Clustering & Customer Segmentation (Mall Customers)
+│
+├── Lab_11/
+│   └── Lab_11.ipynb      # Hierarchical Agglomerative Clustering (Iris Dataset)
+│
 ├── ML-Lab-Manual.pdf     # Official Course Lab Manual & Task Guidelines
 ├── .gitignore            # Git exclusion settings
 └── README.md             # Project documentation
@@ -91,6 +103,38 @@ Machine-Learning-Tasks/
   - **Support Vector Classifier (SVC)**: Built SVM classification model.
   - **Hyperparameter Optimization**: Conducted `GridSearchCV` cross-validation to select optimal hyperparameters.
   - **Model Evaluation**: Evaluated tuned model using Accuracy, Precision, Recall, F1-Score, and Confusion Matrix heatmaps.
+
+### 📌 Lab 08: K-Nearest Neighbors (KNN) Classification
+* **Notebook**: [`Lab_08/Lab_08.ipynb`](./Lab_08/Lab_08.ipynb)
+* **Dataset**: Iris Dataset (`sklearn.datasets`)
+* **Key Tasks Completed**:
+  - **Data Preparation & Scaling**: Split dataset (80% train, 20% test, stratified) and standardized features using `StandardScaler`.
+  - **KNN Model Training**: Trained `KNeighborsClassifier` for `K = 3, 5, 7` and evaluated Accuracy, Precision, Recall, and F1-Score.
+  - **K-Value Analysis**: Evaluated accuracy across `K = 1` to `15` and plotted K vs. Accuracy to identify optimal `K`.
+
+### 📌 Lab 09: Gaussian Naive Bayes Classification
+* **Notebook**: [`Lab_09/Lab_09.ipynb`](./Lab_09/Lab_09.ipynb)
+* **Dataset**: Iris Dataset (`sklearn.datasets`)
+* **Key Tasks Completed**:
+  - **Model Training**: Built and trained `GaussianNB` classifier on stratified 80/20 train-test split.
+  - **Model Evaluation**: Evaluated using Accuracy, weighted Precision, Recall, F1-Score, and full `classification_report`.
+  - **Inference & Probabilities**: Predicted species and class probabilities (`predict_proba`) on unseen sample inputs.
+
+### 📌 Lab 10: K-Means Clustering & Customer Segmentation
+* **Notebook**: [`Lab_10/Lab_10.ipynb`](./Lab_10/Lab_10.ipynb)
+* **Dataset**: Mall Customers Dataset (`kagglehub`)
+* **Key Tasks Completed**:
+  - **Feature Selection & Scaling**: Selected `Annual Income (k$)` and `Spending Score (1-100)` and scaled with `StandardScaler`.
+  - **Optimal K Selection**: Applied the Elbow Method (WCSS/Inertia across `K = 1` to `10`) to determine `K = 5`.
+  - **Clustering & Evaluation**: Fitted `KMeans`, visualized customer segments with centroids, and evaluated with `silhouette_score`.
+
+### 📌 Lab 11: Hierarchical (Agglomerative) Clustering
+* **Notebook**: [`Lab_11/Lab_11.ipynb`](./Lab_11/Lab_11.ipynb)
+* **Dataset**: Iris Dataset (`sklearn.datasets`)
+* **Key Tasks Completed**:
+  - **Dendrogram Analysis**: Standardized features and plotted a Ward linkage dendrogram using `scipy.cluster.hierarchy`.
+  - **Agglomerative Clustering**: Applied `AgglomerativeClustering` (`n_clusters=3`, `linkage='ward'`) and plotted cluster scatter plots.
+  - **Cluster Evaluation**: Measured clustering alignment against true labels using Adjusted Rand Index (ARI) and crosstabulation.
 
 ---
 
