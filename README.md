@@ -166,7 +166,7 @@ To run the Jupyter notebooks locally, make sure you have Python 3 installed alon
 
 ### 1. Install Dependencies
 ```bash
-pip install pandas numpy seaborn scikit-learn jupyterlab
+pip install pandas numpy seaborn matplotlib scikit-learn scipy kagglehub jupyterlab ultralytics opencv-python mediapipe
 ```
 
 ### 2. Launch Jupyter Notebook
