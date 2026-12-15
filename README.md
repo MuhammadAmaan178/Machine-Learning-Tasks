@@ -39,6 +39,12 @@ Machine-Learning-Tasks/
 ├── Lab_11/
 │   └── Lab_11.ipynb      # Hierarchical Agglomerative Clustering (Iris Dataset)
 │
+├── Lab_12/
+│   └── Lab_12.ipynb      # Real-Time Object Detection (YOLOv8 + OpenCV)
+│
+├── Lab_13/
+│   └── Lab_13.ipynb      # Hand Gesture Recognition (MediaPipe HandLandmarker)
+│
 ├── ML-Lab-Manual.pdf     # Official Course Lab Manual & Task Guidelines
 ├── .gitignore            # Git exclusion settings
 └── README.md             # Project documentation
@@ -135,6 +141,22 @@ Machine-Learning-Tasks/
   - **Dendrogram Analysis**: Standardized features and plotted a Ward linkage dendrogram using `scipy.cluster.hierarchy`.
   - **Agglomerative Clustering**: Applied `AgglomerativeClustering` (`n_clusters=3`, `linkage='ward'`) and plotted cluster scatter plots.
   - **Cluster Evaluation**: Measured clustering alignment against true labels using Adjusted Rand Index (ARI) and crosstabulation.
+
+### 📌 Lab 12: Real-Time Object Detection (YOLOv8)
+* **Notebook**: [`Lab_12/Lab_12.ipynb`](./Lab_12/Lab_12.ipynb)
+* **Model**: Pretrained YOLOv8 Nano (`yolov8n.pt`) via `ultralytics`
+* **Key Tasks Completed**:
+  - **Model Loading**: Loaded the lightweight pretrained `YOLO` model for inference.
+  - **Real-Time Detection**: Captured live webcam frames with OpenCV and ran object detection on every frame.
+  - **Visualization & Output**: Drew bounding boxes and class labels on frames and saved the last detection result as `lab12_detection_output.png`.
+
+### 📌 Lab 13: Hand Gesture Recognition (MediaPipe)
+* **Notebook**: [`Lab_13/Lab_13.ipynb`](./Lab_13/Lab_13.ipynb)
+* **Model**: MediaPipe `HandLandmarker` (`hand_landmarker.task`)
+* **Key Tasks Completed**:
+  - **Hand Landmark Detection**: Detected 21 hand landmarks per hand using MediaPipe Tasks API.
+  - **Gesture Classification**: Built a rule-based classifier using landmark distances to recognize `OK`, `Goodbye (open palm)`, `Peace`, and `Thumbs Up`.
+  - **Webcam Capture & Output**: Captured gesture photos with OpenCV, drew bounding boxes, landmarks, and predicted labels, and saved the results (`output_ok.jpg`, `output_goodbye.jpg`, `output_thumbsup.jpg`).
 
 ---
 
